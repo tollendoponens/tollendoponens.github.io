@@ -335,7 +335,7 @@ a { color: inherit; }
   margin-top: 0.7rem;
   padding-left: 0.9rem;
   border-left: 2px solid color-mix(in srgb, var(--blue) 25%, transparent);
-  font-size: var(--size-sm);
+  font-size: 0.73rem;
   line-height: 1.75;
   color: var(--text-2);
 }
