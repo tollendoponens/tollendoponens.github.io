@@ -41,7 +41,7 @@
       note = document.createElement('div');
       note.className = 'cv-note';
       note.setAttribute('role', 'status');
-      note.textContent = '🏗️';
+      note.textContent = 'Let me add some things on it first';
       document.body.appendChild(note);
     }
     const r = cv.getBoundingClientRect();
