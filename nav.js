@@ -41,7 +41,7 @@
       note = document.createElement('div');
       note.className = 'cv-note';
       note.setAttribute('role', 'status');
-      note.textContent = 'Pride is a cardinal sin.';
+      note.textContent = '🏗️';
       document.body.appendChild(note);
     }
     const r = cv.getBoundingClientRect();
